@@ -29,6 +29,13 @@
             "matchUpdateTypes": ["minor", "patch"],
             "automerge": true,
             "automergeType": "pr"
+        },
+        {
+            "description": "Auto-merge mise tools for minor and patch",
+            "matchManagers": ["mise"],
+            "matchUpdateTypes": ["minor", "patch"],
+            "automerge": true,
+            "automergeType": "pr"
         }
     ]
 }
